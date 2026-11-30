@@ -915,7 +915,7 @@ Siehe auch: https://www.w3.org/DesignIssues/LinkedData.html
 
 <br><br>
 
-Das folgende Beispiel zeigt in Wikidata verlinkte Ressourcen zu Michelangelo.
+Das folgende Beispiel zeigt in Wikidata verlinkte Ressourcen mit ihrne URIs zu Michelangelo.
 
 <div style="width:100%;margin: 20px auto;text-align:center;">
     <img src="img/Michelangelo-Werke_wikidata.png" alt="In Wikidata verlinkte Ressourcen zu Michelangelo" style="display:block;width:100%;height:auto;margin:0 auto;"/>
@@ -1296,7 +1296,7 @@ Die konkrete Aufbewahrungsdauer kann abhängig von Fachgebiet, Projekt, Förderb
 Backup und Langzeitarchivierung werden häufig gleichgesetzt. Sie verfolgen jedoch unterschiedliche Ziele.
 
 Ein **Backup** ist eine Sicherungskopie eines bestimmten Datenbestands zu einem bestimmten Zeitpunkt. Es dient dazu, Daten beispielsweise nach einem technischen Defekt, versehentlichem Löschen oder einem Systemausfall wiederherstellen zu können. 
-Für einen sicheren Workflow empfiehlt sich die 3-2-1-Regel. Sie empfiehlt drei Kopien der Daten auf zwei unterschiedlichen Speichermedien, davon eine an einem anderen Ort.
+Für einen sicheren Workflow empfiehlt sich die **3-2-1-Backup-Regel**. Sie empfiehlt drei Kopien der Daten auf zwei unterschiedlichen Speichermedien, davon eine an einem anderen Ort.
 
 Die **Langzeitarchivierung** verfolgt dagegen das Ziel, ausgewählte digitale Informationen über einen langen Zeitraum vollständig, unverändert und benutzbar zu erhalten.
 
@@ -1310,7 +1310,7 @@ Die **Langzeitarchivierung** verfolgt dagegen das Ziel, ausgewählte digitale In
 
 Ein Backup ist also eine wichtige Voraussetzung für ein zuverlässiges Datenmanagement, ersetzt aber keine Langzeitarchivierung.
 
-> 🟠 **Merke**
+> 💡 **Merke**
 >
 > Ein Backup schützt vor Datenverlust. Langzeitarchivierung schützt zusätzlich davor, dass Daten mit der Zeit unlesbar, unverständlich oder unbenutzbar werden.
 
@@ -1328,10 +1328,11 @@ Was unterscheidet ein Backup von einer digitalen Langzeitarchivierung?
 
 Wo können digitale Sammlungs- und Forschungsdaten langfristig gespeichert werden? Zwei wichtige Begriffe sind **digitale Archive** und **Repositorien**.
 
-Sie werden im Alltag manchmal ähnlich verwendet, haben aber unterschiedliche Schwerpunkte.
+Sie werden im Alltag manchmal ähnlich verwendet, haben aber unterschiedliche Schwerpunkte:
+<br>
 <br>
 
-> **Digitale Archive**
+🟠 **Digitale Archive**
 
 Ein digitales Langzeitarchiv übernimmt die Verantwortung für die langfristige Aufbewahrung und Erhaltung digitaler Objekte.
 
@@ -1345,7 +1346,9 @@ Das Archiv konzentriert sich vor allem auf den langfristigen Erhalt und die Inte
 
 <br>
 
-> **Repositorien** 
+---
+
+ 🟠  **Repositorien** 
 
 Ein Repositorium ist eine Plattform zur Organisation und Bereitstellung digitaler Inhalte. Die Daten können öffentlich oder für eine bestimmte Nutzer*innengruppe zugänglich sein.
 
@@ -1375,7 +1378,7 @@ Ein Beispiel ist [RADAR4Culture](https://radar4culture.radar-service.eu/radar/de
 
 Die Grenzen sind nicht immer eindeutig: Manche Repositorien sind an Langzeitarchive angeschlossen oder bieten selbst zusätzliche Archivierungsleistungen an.
 
-> 🟠 **Merke**
+> 💡  **Merke**
 >
 > Ein Repositorium ist nicht automatisch ein Langzeitarchiv. Umgekehrt muss ein Langzeitarchiv nicht gleichzeitig eine öffentliche Publikationsplattform sein. Entscheidend ist, welche Leistungen tatsächlich angeboten und dauerhaft gewährleistet werden.
 
@@ -1441,7 +1444,8 @@ Für ein Langzeitarchiv bedeutet dies beispielsweise:
 
 - offene Protokolle und Standards zu verwenden,
 - Dateiformate regelmäßig zu überprüfen und bei Bedarf zu aktualisieren,
-- ausreichende Metadaten zu Kontext und Interpretation der Daten zu erhalten.
+- ausreichende Metadaten zu Kontext und Interpretation der Daten zu erhalten.#
+- persistenten Identifikatoren nutzen und in einer durchsuchbaren Ressource auffindbar machen. Bei einem Dark Archive mit eingeschränktem Benutzerzugang würde es ausreichen zu wissen, dass sich die Daten in einem Verzeichnis im Archiv befinden. Dann können Nutzende zumindest Kontakt aufnehmen. 
 
 <br>
 
@@ -1496,6 +1500,13 @@ Solche Zertifizierungen können bei der Auswahl eines geeigneten Langzeitarchivs
 
 
 
+<div style="font-size:0.8em">
+
+**Quelle:**
+Heseler, J.; Büttner, A.; & Arnold, M. (2024). Grundlagen der digitalen Langzeitarchivierung: Eine Handreichung zur digitalen Langzeitarchivierung aus Perspektive der NFDI4Culture Community. Aufgabenbereich Datenpublikation und Langzeitarchivierung (TA4). https://doi.org/10.5281/zenodo.10281971
+
+</div>
+
 ---
 
 ### Archivwürdigkeit & -formate
@@ -1540,12 +1551,12 @@ Bei der Bewertung der zu erhaltenden Eigenschaften können zwei Ansätze helfen:
 
 - **Provenienzbasierter Ansatz**
 
-Hier steht die ursprüngliche Absicht im Mittelpunkt, mit der ein analoges oder digitales Objekt erstellt wurde. Welche Eigenschaften sollten bei der Erstellung erhalten bleiben? Was macht das Objekt in seinem ursprünglichen Kontext aus?
+Hier steht die ursprüngliche Absicht im Mittelpunkt, mit der ein analoges oder digitales Objekt erstellt wurde. Welche Eigenschaften sollten bei der Erstellung erhalten bleiben? Was macht das Objekt in seinem ursprünglichen Kontext aus? 
 <br>
 
 - **Nutzergruppenbasierter Ansatz**
 
-Hier wird gefragt, welche Bedürfnisse zukünftige Nutzergruppen haben. Welche Informationen und technischen Eigenschaften benötigen Forschende, Lehrende oder andere Interessierte?
+Hier wird gefragt, welche Bedürfnisse zukünftige Nutzergruppen haben. Welche Informationen und technischen Eigenschaften benötigen Forschende, Lehrende oder andere Interessierte? Daraus ergibt sich der Anspruch an die Qualität für die Archivierung.
 
 Beide Perspektiven können sich ergänzen.
 
@@ -1556,8 +1567,8 @@ Beide Perspektiven können sich ergänzen.
 >
 > Ein geeignetes Dateiformat ist eine wichtige Voraussetzung für die langfristige Nutzbarkeit digitaler Informationen.
 
-Für die Auswahl sollten immer das Material, der Verwendungszweck und die Zielgruppe berücksichtigt werden. Ein Format, das für eine Online-Präsentation geeignet ist, muss nicht automatisch auch für die Langzeitarchivierung geeignet sein.
-Betrachten wir den Stein von Rosetta als Beispiel. Für die digitale Dokumentation können unterschiedliche Datenarten entstehen:
+Für die Auswahl sollten immer das Material, der Verwendungszweck und die Zielgruppe berücksichtigt werden. Ein Format, das für eine zukünftige virtuelle Erkundung geeignet ist, muss nicht automatisch auch für die Langzeitarchivierung geeignet sein.
+Betrachten wir den Stein von Rosetta als Beispiel. Für die digitale Dokumentation können unterschiedliche Datenarten entstehen: zum Einen 3D Modelle für zukünftige virtuelle Präsentationen und zum Anderen Rohdaten für eine zukünftige wissenschaftliche Nutzung:
 
 <div style="width:100%;margin: 20px auto;text-align:center;">
     <img src="img/Infografik-archivierung-rosetta.png" alt="Infografik zur Archivierung des Steins von Rosetta" style="display:block;width:100%;height:auto;margin:0 auto;"/>
@@ -1581,6 +1592,14 @@ Für verschiedene Anwendungsbereiche gibt es Empfehlungen zu geeigneten Archivfo
 | Audio | FLAC, BWF, WAVE mit LPCM |
 
 >Die Empfehlungen sind eine Orientierung. Die konkrete Auswahl sollte immer anhand der erhaltenswerten Eigenschaften und der Anforderungen des jeweiligen Archivierungsprojekts erfolgen.
+
+
+<div style="font-size:0.8em">
+
+**Tabelle erstellt nach**
+Heseler, J.; Büttner, A.; & Arnold, M. (2024). Grundlagen der digitalen Langzeitarchivierung: Eine Handreichung zur digitalen Langzeitarchivierung aus Perspektive der NFDI4Culture Community. Aufgabenbereich Datenpublikation und Langzeitarchivierung (TA4). https://doi.org/10.5281/zenodo.10281971
+
+</div>
 
 **Weitere Quellen für Formatempfehlungen:**
 
