@@ -172,7 +172,7 @@ Zu berücksichtigen sind beispielsweise:
 
 - Datenbanken und weitere Software,
 
-- Werkzeuge zur Datenbereinigung und -anreicherung, beispielsweise OpenRefine,
+- Werkzeuge zur Datenbereinigung und -anreicherung (z.B. OpenRefine)
 
 - Personal für Erschließung, Dokumentation und Qualitätssicherung,
 
@@ -180,12 +180,17 @@ Zu berücksichtigen sind beispielsweise:
 
 - gegebenenfalls externe Dienstleistungen.
 
-Auch Anforderungen von Drittmittelgebern sollten frühzeitig berücksichtigt werden.
+Auch Anforderungen von Drittmittelgebern sollten frühzeitig berücksichtigt werden. In den [DFG-Praxisregeln „Digitalisierung“](https://doi.org/10.5281/zenodo.7435724) wird z. B. grundsätzlich eine Auflösung von 300 ppi (pixel per inch) für die Herstellung von Digitalisaten empfohlen.
 
 ### Checkliste: Welche Fragen müssen früh geklärt werden?
 
 ![Planung von Publikation und Archivierung](img/Workflow-Planung-Archivierung.png)
 
+> [!NOTE] ⬇️ Download
+> [Checkliste als PDF-Download](https://github.com/soda-collections-objects-data-literacy/SODaBasiskurs-Modul5/blob/main/checkliste_planung_publikation_archivierung.pdf)
+
+<br>
+<br>
 
 1. Ziele und Nutzungsszenarien
 - [ ] Wie viele Objekte umfasst die Sammlung, und welches Datenvolumen ist zu erwarten?
