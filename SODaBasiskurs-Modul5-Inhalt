@@ -514,9 +514,9 @@ Im Rahmen der achtjährigen Projektphase wurden von 362 Kulturinstitutionen insg
 <br>
 
 
-> **Was zeigt das Beispiel?**
->
-> Durch die Bereitstellung offener Daten können Menschen außerhalb einer Institution neue Perspektiven auf Sammlungen entwickeln und Anwendungen erstellen, für die der Institution möglicherweise selbst die Zeit oder die technischen Ressourcen fehlen.
+**Was zeigt das Beispiel?**
+
+Durch die Bereitstellung offener Daten können Menschen außerhalb einer Institution neue Perspektiven auf Sammlungen entwickeln und Anwendungen erstellen, für die der Institution möglicherweise selbst die Zeit oder die technischen Ressourcen fehlen.
 
 #### 2. Automatische Kartierungen: Sammlungsdaten auf Karten untersuchen
 
@@ -673,7 +673,7 @@ SPARQL ist eine Abfragesprache für Daten, die nach dem RDF-Modell strukturiert 
 
 
 <div style="float:left;width:60%;margin: 5px 5px 20px 20px;">
-    <img src="img/mimotextbase-diagramm.png" alt="Quantitative Visualisierung von Themen und Begriffen in MIMOTextBase" style="width:100%;"/>
+    <img src="img/MiMo-Textbase-Topics-Bubble-Chart.png" alt="Quantitative Visualisierung von Themen und Begriffen in MIMOTextBase" style="width:100%;"/>
     <p style="text-align:left;font-size:0.8em">Screenshot einer Visualisierung aus MiMOTextBase. Balkendiagramm zur Anzahl und Themen der drei unterschiedenen Erzählformen von Schriftstellern.</p>
 </div>
 
