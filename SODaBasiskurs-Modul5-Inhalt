@@ -817,6 +817,8 @@ Wichtige Merkmale von LIDO:
     <p style="text-align:center;font-size:0.8em">Beispiel für die Verknüpfung eines LIDO-Eintrags mit dem AAT-Begriff „Silber“.</p>
 </div>
 
+<br>
+
 >**Merke**
 >
 >LIDO ist besonders geeignet, um Objektinformationen aus Sammlungen in standardisierter Form auszutauschen und für die Veröffentlichung auf übergreifenden Plattformen, beispielsweise der Deutschen Digitalen Bibliothek (DDB), bereitzustellen.
@@ -897,15 +899,15 @@ Vorteile:
     <p style="text-align:center;font-size:0.8em">Fünf-Sterne-Modell von Tim Berners-Lee, CC0</p>
 </div>
 
-⭐          verfügbar im Web mit offener Lizenz (*OL*= open licence)<br>
+⭐          verfügbar im Web mit offener Lizenz (**OL** = open licence)<br>
 <br>
-⭐⭐       als maschinenlesbare strukturierte Daten verfügbar, z. B. excel anstatt PDF (*RE*= machine-readable) <br>
+⭐⭐       als maschinenlesbare strukturierte Daten verfügbar, z. B. excel anstatt PDF ( **RE** = machine-readable) <br>
 <br>
-⭐⭐⭐    nutze offene Formate z. B. CSV statt excel (*OF*= open format).<br>
+⭐⭐⭐    nutze offene Formate z. B. CSV statt excel ( **OF** = open format).<br>
 <br>
-⭐⭐⭐⭐    Alles darüber plus: füge *URI*s (Uniform Resource Identifier) bei, damit die Ressource auffindbar ist.  <br>
+⭐⭐⭐⭐    Alles darüber plus: füge **URI**s (Uniform Resource Identifier) bei, damit die Ressource auffindbar ist.  <br>
 <br>
-⭐⭐⭐⭐⭐  Alles darüber plus: nutze offene Standards des W3C Konsortiums (RDF und SPARQL), um weitere URIs zu verlinken und ein Linked Open Data Netz zu bilden (*LD*).<br>
+⭐⭐⭐⭐⭐  Alles darüber plus: nutze offene Standards des W3C Konsortiums (RDF und SPARQL), um weitere URIs zu verlinken und ein Linked Open Data Netz zu bilden (**LD**).<br>
 <br><br>
 <div style="clear:both;"></div>
 
