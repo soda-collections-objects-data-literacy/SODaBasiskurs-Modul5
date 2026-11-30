@@ -38,7 +38,13 @@ Dabei sind zwei Prozesse zu unterscheiden:
 
 Beide Prozesse hängen eng zusammen, verfolgen aber unterschiedliche Ziele.
 
-**Das erwartet Sie**
+<br>
+
+---
+
+<br>
+
+<span style="font-size:1.5em; font-weight:bold;">Das erwartet Sie</span>
 
 Das Modul umfasst **sieben Einheiten**. Sie enthalten kurze inhaltliche Abschnitte, Beispiele, Vertiefungen und interaktive Aufgaben.
 
@@ -69,15 +75,15 @@ Publizieren und Archivieren werden im Alltag manchmal gleichgesetzt. Beides hat 
 
 Beim **Publizieren** steht die Nutzung im Vordergrund: 
 - Daten sollen auffindbar, zugänglich und möglichst nachnutzbar sein.
-- Referenzierung über Persistente Identifikatoren (mittel- bis längerfrister Zugriff)
+- Referenzierung über Persistente Identifikatoren (mittel- bis längerfrister Zugriff).
 - Sie liegen meist in komprimierter Form vor, damit sie schneller abrufbar sind.
 
 <br>
 
 Beim **Archivieren** steht dagegen der langfristige Erhalt im Vordergrund:
 - Die Daten sollen auch in Zukunft möglichst vollständig, verlustfrei, unverfälscht und interpretierbar erhalten bleiben.
-- der Zugang zum Archiv ist oft eingeschränkter als bei publizierten Daten
-- auch im Archiv bekommen die Datenpakete Identifikatoren, um Zuordnungen möglich zu machen.
+- Der Zugang zum Archiv ist oft eingeschränkter als bei publizierten Daten.
+- Auch im Archiv bekommen die Datenpakete Identifikatoren, um Zuordnungen möglich zu machen.
 
 
 ### Publizieren
@@ -1282,7 +1288,8 @@ Die konkrete Aufbewahrungsdauer kann abhängig von Fachgebiet, Projekt, Förderb
 
 Backup und Langzeitarchivierung werden häufig gleichgesetzt. Sie verfolgen jedoch unterschiedliche Ziele.
 
-Ein **Backup** ist eine Sicherungskopie eines bestimmten Datenbestands zu einem bestimmten Zeitpunkt. Es dient dazu, Daten beispielsweise nach einem technischen Defekt, versehentlichem Löschen oder einem Systemausfall wiederherstellen zu können.
+Ein **Backup** ist eine Sicherungskopie eines bestimmten Datenbestands zu einem bestimmten Zeitpunkt. Es dient dazu, Daten beispielsweise nach einem technischen Defekt, versehentlichem Löschen oder einem Systemausfall wiederherstellen zu können. 
+Für einen sicheren Workflow empfiehlt sich die 3-2-1-Regel. Sie empfiehlt drei Kopien der Daten auf zwei unterschiedlichen Speichermedien, davon eine an einem anderen Ort.
 
 Die **Langzeitarchivierung** verfolgt dagegen das Ziel, ausgewählte digitale Informationen über einen langen Zeitraum vollständig, unverändert und benutzbar zu erhalten.
 
@@ -2180,8 +2187,6 @@ Rechtliche und ethische Fragen sollten erst kurz vor der Veröffentlichung gepr�
 
 
 
-
-## Literatur und Quellen
 
 ## Verwendete Ressourcen und weiterführende Literatur
 
