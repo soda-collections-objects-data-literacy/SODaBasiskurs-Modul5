@@ -674,10 +674,10 @@ SPARQL ist eine Abfragesprache für Daten, die nach dem RDF-Modell strukturiert 
 
 <div style="float:left;width:60%;margin: 5px 5px 20px 20px;">
     <img src="img/MiMo-Textbase-Topics-Bubble-Chart.png" alt="Quantitative Visualisierung von Themen und Begriffen in MIMOTextBase" style="width:100%;"/>
-    <p style="text-align:left;font-size:0.8em">Screenshot einer Visualisierung aus MiMOTextBase. Balkendiagramm zur Anzahl und Themen der drei unterschiedenen Erzählformen von Schriftstellern.</p>
+    <p style="text-align:left;font-size:0.8em">Screenshot einer Visualisierung aus MiMOTextBase. Die Bubble Chart zeigt an, welche Themen, wie oft in den Romanen vorkommen. Je größer der Kreis, desto öfter kommt das Thema vor.</p>
 </div>
 
-Im [Projekt MIMOTextBase](https://mimotext.github.io/MiMoTextBase_Tutorial/aboutMiMoTextBase.html) wurden bibliografische Verzeichnisse, Fachliteratur und Primärtexte als Quellen genutzt, um strukturierte Informationen wie Autor*innen und Werke zu extrahieren. Diese Informationen wurden über eine Wikibase-Datenbank als Linked Open Data bereitgestellt.
+Das [Projekt MIMOTextBase](https://mimotext.github.io/MiMoTextBase_Tutorial/aboutMiMoTextBase.html) wurde im Rahmen des Projekts "Mining and Modeling Text" (2019-2023) entwickelt. Der Wissensgraph von etwa 2000 Romanen der französischen Aufklärung speichert und liefert Daten über einen SPARQL-Endpunkt. Um diese Daten zu erheben, wurden bibliografische Verzeichnisse, Fachliteratur und Primärtexte als Quellen genutzt, um strukturierte Informationen wie Autor*innen und Werke zu extrahieren. Diese Informationen wurden über eine Wikibase-Datenbank als Linked Open Data bereitgestellt.
 
 Dadurch lassen sich die Daten mit SPARQL abfragen, systematisch auswerten und visualisieren. So können beispielsweise Beziehungen zwischen Autor*innen, Werken und Themen untersucht werden.
 
