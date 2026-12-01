@@ -28,7 +28,7 @@ Die Materialien können frei genutzt, adaptiert und in eigene Lehr-/Lernkontexte
 Dieses Repository steht unter der [Creative Commons Namensnennung 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.de)-Lizenz.  
 Bitte nenne bei Verwendung die Quelle wie folgt:
 
-> SODa-Initiative. *SODa OERs – Open Educational Resources for Semantic Data and FAIR Practices*. https://github.com/[user]/[repo], CC BY 4.0
+SODa-Verbundprojekt. SODa OERs – Open Educational Resources for Semantic Data and FAIR Practices. https://github.com/soda-collections-objects-data-literacy/SODaBasiskurs-Modul5, CC BY 4.0
 
 Die verwendeten Grafiken und Bilder können zum Teil unter anderen Lizenzen stehen. Bitte die angegebene Lizenzierung jeweils prüfen und in der Verwendung entsprechend angeben.
 
