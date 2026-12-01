@@ -1,7 +1,9 @@
 # SODaBasiskurs-Modul5
 SODa Basiskurs Modul 5: Publizieren und Archivieren | Selbstlernkurs
 
-Dieses Repository enthält offene Bildungsmaterialien (Open Educational Resources, OERs) im Kontext von SODa. Die Materialien wurden im Rahmen der [SODa-Initiative](https://sammlungen.io) entwickelt und richten sich an Forschende, Sammlungsbetreuende, Sammlungsleitende und darüber hinaus.
+Dieses Repository enthält offene Bildungsmaterialien (Open Educational Resources, OERs) im Kontext von SODa. Die Materialien wurden im Rahmen des [SODa-Verbundprojektes](https://sammlungen.io) entwickelt und richten sich an Forschende, Sammlungsbetreuende, Sammlungsleitende und darüber hinaus.
+
+Kurs im Browser ansehen: https://liascript.github.io/course/?https://raw.githubusercontent.com/soda-collections-objects-data-literacy/SODaBasiskurs-Modul5/main/SODaBasiskurs-Modul5-Inhalt#1 
 
 ## Inhalte
 
