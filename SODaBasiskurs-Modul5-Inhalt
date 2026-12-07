@@ -518,7 +518,7 @@ Im Rahmen der achtjährigen Projektphase wurden von 362 Kulturinstitutionen insg
 
 Durch die Bereitstellung offener Daten können Menschen außerhalb einer Institution neue Perspektiven auf Sammlungen entwickeln und Anwendungen erstellen, für die der Institution möglicherweise selbst die Zeit oder die technischen Ressourcen fehlen.
 
-#### 2. Automatische Kartierungen: Sammlungsdaten auf Karten untersuchen
+#### Automatische Kartierungen: Sammlungsdaten auf Karten untersuchen
 
 Sammlungsdaten enthalten häufig geografische Informationen, beispielsweise Fundorte, Herstellungsorte, Herkunftsorte oder Stationen einer Expedition. Sind solche Angaben vorhanden, können sie mit geografischen Koordinaten ergänzt und auf Karten dargestellt werden.
 
@@ -551,7 +551,7 @@ Auf dieser Grundlage lassen sich beispielsweise Fundorte von Objekten oder die a
 >
 > Durch geografische Anreicherung werden Sammlungsdaten räumlich auswertbar. Karten können helfen, Verteilungen, Beziehungen und mögliche Forschungsperspektiven zu entdecken. Linked Open Data ermöglicht es, Sammlungs- und Forschungsdaten über Institutions- und Datensatzgrenzen hinweg zu verknüpfen. Geografische Informationen können dadurch nicht nur auf Karten dargestellt, sondern auch mit weiteren Informationen zu Personen, Objekten und historischen Ereignissen in Beziehung gesetzt werden.
 
-#### 3. Kritische Visualisierungen: Sammlungen neu entdecken
+#### Kritische Visualisierungen: Sammlungen neu entdecken
 
 Sammlungen umfassen oft Tausende oder sogar Millionen von Objekten. In einem klassischen Online-Katalog werden diese meist einzeln recherchiert. Visualisierungen ermöglichen es dagegen, viele Objekte gleichzeitig zu betrachten und nach bestimmten Merkmalen zu ordnen.
 
@@ -589,7 +589,7 @@ Je nach verfügbaren Metadaten können beispielsweise Material, Prägeort oder E
 >
 > Visualisierungen ermöglichen es, große Sammlungen explorativ zu untersuchen. Sie können neue Fragen anregen und Zusammenhänge sichtbar machen, die bei der Suche nach einzelnen Objekten verborgen bleiben.
 
-#### 4. KI-Training: Bildinhalte automatisiert erkennen
+#### KI-Training: Bildinhalte automatisiert erkennen
 
 Sammlungen enthalten große Mengen digitalisierter Bilder. Diese Bilder können mithilfe von Methoden der künstlichen Intelligenz analysiert werden, um bestimmte Motive oder Bildelemente automatisch zu erkennen und zu beschreiben.
 
@@ -620,7 +620,7 @@ Ein möglicher Anwendungsfall ist die automatische Erkennung von Bildelementen, 
 
 
 
-#### 5. Wissensgraphen und Netzwerkanalysen: Beziehungen sichtbar machen
+#### Wissensgraphen und Netzwerkanalysen: Beziehungen sichtbar machen
 
 Sammlungsobjekte stehen häufig in Beziehung zu Menschen, Orten, Institutionen, Expeditionen oder historischen Ereignissen. Diese Beziehungen sind in klassischen Katalogen nicht immer leicht zu erkennen.
 
@@ -655,7 +655,7 @@ Das [Museum für Naturkunde Berlin](https://website-archiv.museumfuernaturkunde.
 >
 > Wenn Informationen über Sammler*innen, Expeditionen, Orte und Objekte miteinander verknüpft werden, können neue Forschungsfragen zu wissenschaftlichen Netzwerken, Sammlungsgeschichte und der Entstehung von Wissen untersucht werden.
 
-#### 6. Datenanalysen: Informationen aus Texten und Metadaten gewinnen
+#### Datenanalysen: Informationen aus Texten und Metadaten gewinnen
 
 Sammlungsdaten lassen sich nicht nur visuell oder geografisch untersuchen. Auch strukturierte Metadaten, bibliografische Angaben und digitalisierte Texte können automatisiert ausgewertet werden.
 
